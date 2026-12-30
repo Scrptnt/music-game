@@ -4,7 +4,9 @@ import { SILENCE } from './silence.js';
 
 const $ = (id) => document.getElementById(id);
 const STORE_KEY = 'musicCards.v1';
-const PAPER = { a4: ['210mm', '297mm', 'A4'], letter: ['215.9mm', '279.4mm', 'letter'] };
+// Paper size in mm and the CSS @page name.
+const PAPER = { a4: [210, 297, 'A4'], letter: [215.9, 279.4, 'letter'] };
+const CARD_W = 63, CARD_H = 88, GAP = 2; // mm
 
 const defaultPlayerUrl = new URL('play.html', location.href).href.split('#')[0];
 
@@ -298,8 +300,12 @@ function renderPreview() {
 function buildPrint() {
   const { paper, flip, cutLines } = state.settings;
   const [w, h, size] = PAPER[paper] || PAPER.a4;
-  const gap = paper === 'letter' ? '2mm' : '3mm'; // Letter is 18 mm shorter than A4
-  $('page-size').textContent = `@page { size: ${size}; margin: 0; } :root { --paper-w: ${w}; --paper-h: ${h}; --card-gap: ${gap}; }`;
+  // Centre the 3x3 block with page margins (0.5 mm slack so rounding can't overflow).
+  const blockW = 3 * CARD_W + 2 * GAP, blockH = 3 * CARD_H + 2 * GAP;
+  let mx = ((w - blockW) / 2 - 0.5).toFixed(2), my = ((h - blockH) / 2 - 0.5).toFixed(2);
+  const forced = new URLSearchParams(location.search).get('pagemargin'); // test hook: simulate browser margins
+  if (forced) mx = my = forced;
+  $('page-size').textContent = `@page { size: ${size}; margin: ${my}mm ${mx}mm; background: #fff; } :root { --card-gap: ${GAP}mm; }`;
   const root = $('print-root');
   root.innerHTML = '';
   const songs = printable();
@@ -477,4 +483,9 @@ $('testQr').onclick = () => {
   if (state.settings.playerUrl === defaultPlayerUrl) state.settings.playerUrl = '';
   renderSettings();
   renderAll();
+  // ?paper=letter&flip=short lets automated print tests pick settings; ?printtest builds the sheets.
+  const qs = new URLSearchParams(location.search);
+  if (qs.has('paper')) state.settings.paper = qs.get('paper');
+  if (qs.has('flip')) state.settings.flip = qs.get('flip');
+  if (qs.has('printtest')) { buildPrint(); document.body.dataset.ready = '1'; }
 })();

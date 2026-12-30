@@ -273,23 +273,33 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 #print-root { display: none; }
 
+/* The card maker is a light page: keep the whole canvas light so page margins never print dark. */
+html:has(body.maker) { color-scheme: light; background: #fff; }
+
 @media print {
-  body.maker { background: #fff; }
+  html, body.maker { background: #fff !important; color-scheme: light; }
   body.maker > *:not(#print-root) { display: none !important; }
   #print-root { display: block; }
+  /* A sheet is exactly the 3x3 card block (193 x 268 mm), NOT a full page.
+     The page margins (set in @page from JS) centre it on the paper. If a browser
+     adds its own margins instead (e.g. Safari), the block is still smaller than
+     the printable area, so a sheet can never spill onto the next page. */
   .sheet {
-    width: var(--paper-w);
-    height: var(--paper-h);
+    width: calc(3 * 63mm + 2 * var(--card-gap));
+    height: calc(3 * 88mm + 2 * var(--card-gap));
+    margin: 0 auto;
     display: grid;
     grid-template-columns: repeat(3, 63mm);
-    grid-auto-rows: 88mm;
+    grid-template-rows: repeat(3, 88mm);
     /* gaps between cards so a slightly misaligned duplex print doesn't show the neighbouring card */
-    gap: var(--card-gap, 3mm);
-    justify-content: center;
-    align-content: center;
-    page-break-after: always;
+    gap: var(--card-gap);
+    overflow: hidden;
+    break-inside: avoid;
+    page-break-inside: avoid;
     break-after: page;
+    page-break-after: always;
   }
+  .sheet:last-child { break-after: auto; page-break-after: auto; }
   .sheet .pcard { border-radius: 0; }
   .sheet.cutlines .pcard { outline: 0.15mm dashed #bbb; outline-offset: -0.075mm; }
 }
