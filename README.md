@@ -44,6 +44,10 @@ The QR codes must point at a public **https** address. Phones can't open `localh
 
 To develop locally, run `python3 -m http.server 8000` and open http://localhost:8000. ES modules don't load over `file://`.
 
+## Ready-to-print PDF
+
+`print/uzmini-nu-cards-A4.pdf` contains all cards of the standard deck (A4, fronts and mirrored backs). It's linked from the card maker. After changing the deck, push, wait for Pages to update, then run `scripts/make_pdf.sh` and commit the new PDF.
+
 ## Printing tips
 
 - Print at **100% / actual size**, with **no margins** and **background graphics** on.
