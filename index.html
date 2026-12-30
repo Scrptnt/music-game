@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f1020">
+  <title>Music cards</title>
+  <link rel="icon" href="assets/icon.svg">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <script>
+    // A card link that points at the site root still opens the player.
+    if (/[#?&](c|t)=/.test(location.hash + location.search)) location.replace('play.html' + location.search + location.hash);
+  </script>
+  <div class="landing">
+    <div>
+      <h1>Music cards</h1>
+      <p>Scan a card, listen to 30 seconds and guess the year. Then flip the card to check.</p>
+      <div class="actions">
+        <a class="btn primary" href="play.html">Play: scan a card</a>
+        <a class="btn ghost" href="cards.html">Make &amp; print cards</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

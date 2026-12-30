@@ -1,0 +1,768 @@
+{
+ "name": "Dziesmu laiks",
+ "songs": [
+  {
+   "id": 96573644,
+   "artist": "Margarita Vilcāne",
+   "title": "Baltā saule",
+   "year": 1970,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f622e69d14b7fc346b85c7c9ffc957a8/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 96573646,
+   "artist": "Ojārs Grīnbergs",
+   "title": "Kam ziedi, mežābele",
+   "year": 1970,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f622e69d14b7fc346b85c7c9ffc957a8/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 93785962,
+   "artist": "Bumbiere, Vilcāne, Lapčenoks, Grīnbergs",
+   "title": "Teic, kur zeme tā",
+   "year": 1971,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8ee51e445a36e0ff795e6467cb3948d5/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 93785974,
+   "artist": "Ojārs Grīnbergs",
+   "title": "Somu pirts",
+   "year": 1971,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8ee51e445a36e0ff795e6467cb3948d5/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 1833031,
+   "artist": "N. Bumbiere & V. Lapčenoks",
+   "title": "Manai dzimtenei",
+   "year": 1973,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a83cafa79848933d334ce5f810d92999/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 89941085,
+   "artist": "Nora Bumbiere",
+   "title": "Ķiršu lietus",
+   "year": 1975,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/503c1126c15c5f53cd3d63d04ad90e7a/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 94636434,
+   "artist": "N. Bumbiere & V. Lapčenoks",
+   "title": "Mēmā dziesma",
+   "year": 1976,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/22f63455d55273b2a3712146a0b22b94/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 1969762,
+   "artist": "Nora Bumbiere",
+   "title": "Par pēdējo lapu",
+   "year": 1977,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b238bb2e320e7b74d1c18352e4e97da9/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 88515753,
+   "artist": "Mirdza Zīvere & Aija Kukule",
+   "title": "Tai pilsētā",
+   "year": 1978,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ada40fab1d0016bb7fb159715aa1b531/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 131849610,
+   "artist": "Menuets",
+   "title": "Dziesma, ar ko tu sāksies?",
+   "year": 1979,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d107c6336fa06d2a2c7f0c0c4692653c/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 515503702,
+   "artist": "Mirdza Zīvere",
+   "title": "Es aiziet nevaru",
+   "year": 1979,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fc38f012fbec14fae420e396c2cfb6f5/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 356801601,
+   "artist": "Credo",
+   "title": "Ziņģe par bailēm",
+   "year": 1980,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/552789243bdcbe86b186695af31b26b5/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 1832933,
+   "artist": "Imants Skrastiņš",
+   "title": "Kamolā tinēja",
+   "year": 1980,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4b7cdffb6c6b3bc665ec0ae5c039ba6e/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 1171476292,
+   "artist": "Zodiac",
+   "title": "Pacific",
+   "year": 1980,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bcb1d32d8a3911f753b6ab51648a4f38/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 10549280,
+   "artist": "Žoržs Siksna",
+   "title": "Muļķe sirds",
+   "year": 1980,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4ffb56a8e758525479f141ae806053db/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 10549279,
+   "artist": "Aija Kukule & Līga Kreicberga",
+   "title": "Dāvāja Māriņa",
+   "year": 1981,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4ffb56a8e758525479f141ae806053db/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 356801621,
+   "artist": "Credo",
+   "title": "Meitene ar kallu ziediem",
+   "year": 1981,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/552789243bdcbe86b186695af31b26b5/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 111928482,
+   "artist": "Uldis Stabulnieks",
+   "title": "Tik un tā",
+   "year": 1981,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aaed8abe00207e79b0221148c58933b2/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 94636432,
+   "artist": "Jānis Paukštello",
+   "title": "Cielaviņa",
+   "year": 1982,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/22f63455d55273b2a3712146a0b22b94/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 77919363,
+   "artist": "Līvi",
+   "title": "Zīlīte",
+   "year": 1982,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/67905aeedeb8e039c80afbf468c5131a/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 88614865,
+   "artist": "Pērkons",
+   "title": "Pie baltas lapas",
+   "year": 1983,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a73fde84eba04c026c43ca577c6fcae7/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 62107124,
+   "artist": "Mirdza Zīvere",
+   "title": "Lūgums",
+   "year": 1984,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/abf501d218a2b0aec18d9380e915af83/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 88850951,
+   "artist": "Eolika",
+   "title": "Pasaule, pasaulīt",
+   "year": 1985,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e465af6b46cb003d87a9915877d8c13b/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 1362490132,
+   "artist": "Jumprava",
+   "title": "Par rozēm",
+   "year": 1985,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bebaa1115be3722afc44364bbd708651/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 113857054,
+   "artist": "Igo & Remix",
+   "title": "Meitenei kafejnīcā",
+   "year": 1986,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e86c1b29c5e5a33c126263215fcc049e/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 88593821,
+   "artist": "Līvi",
+   "title": "Dzimtā valoda",
+   "year": 1986,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1edbd44c23dabded2ffbe9b394e35798/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 73834777,
+   "artist": "Līvi",
+   "title": "Vecgada dziesmiņa (Eglīte)",
+   "year": 1986,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1b0e5e112bc37a1ecdc861f617c680f8/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 133251974,
+   "artist": "Turaidas Roze",
+   "title": "Svētku diena",
+   "year": 1986,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/990a32288c937ae6c2de2266ae57220f/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 73626273,
+   "artist": "Brāļi Ziemeļi",
+   "title": "Uzsniga sniedziņš balts",
+   "year": 1987,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7b44bd3dca4ad5295aef0f66d942fd88/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 88851553,
+   "artist": "Pērkons",
+   "title": "Gandrīz tautasdziesma",
+   "year": 1987,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5cbf4aafb3c601a341d163769eaaff08/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 113857310,
+   "artist": "Igo & Remix",
+   "title": "Pie laika",
+   "year": 1988,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e86c1b29c5e5a33c126263215fcc049e/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 1362490702,
+   "artist": "Jumprava",
+   "title": "Ziemeļmeita",
+   "year": 1988,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e5f3d3e13b40612fd9465a4e2f808004/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 68012914,
+   "artist": "Mārtiņš Brauns",
+   "title": "Saule, Pērkons, Daugava",
+   "year": 1988,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/eece92ab8ec197af086a3f1cf6c77a56/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 89809539,
+   "artist": "Linga",
+   "title": "Nāc dejot",
+   "year": 1989,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d4ca4d19b72d6dd2f723341e6146ebea/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 88849751,
+   "artist": "Pērkons",
+   "title": "Mēs pārtiekam viens no otra",
+   "year": 1989,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/246b19a29e5ca34bd207f0855c19c119/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 2621067492,
+   "artist": "Zemgals, Bubēlis, Pihlaps",
+   "title": "Atmostas Baltija",
+   "year": 1989,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b04ac4e855dd508e2f30c79a33c6ce6d/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 1362490782,
+   "artist": "Jumprava",
+   "title": "Baltā",
+   "year": 1990,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e5f3d3e13b40612fd9465a4e2f808004/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 837463732,
+   "artist": "Jauns Mēness",
+   "title": "Piekūns skrien debesīs",
+   "year": 1991,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7eefc8aefc32c6e228478cf742758836/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 1690792947,
+   "artist": "Zodiaks",
+   "title": "Manas mīļākās puķes",
+   "year": 1991,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5812ad70100a3d22200b4e2be7fd751d/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 823198582,
+   "artist": "Jauns Mēness",
+   "title": "Kad mēness jūrā krīt",
+   "year": 1992,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ffe1a4fbc72b8502e69d4cfbe2892051/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 83570658,
+   "artist": "Otra Puse",
+   "title": "Pēc lietus",
+   "year": 1992,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b6c732caf43c5874921405e865c65b9a/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 88338431,
+   "artist": "bet bet",
+   "title": "Mana mīļā meitene",
+   "year": 1992,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/16831fccf7c1b96379367526bc686730/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 106356024,
+   "artist": "Olga Rajecka & Bāze 7",
+   "title": "Kad man vairs nebūs 16",
+   "year": 1993,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2261064294819aebfa943da6c0007cfa/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 632253202,
+   "artist": "bet bet",
+   "title": "Vakara vējā",
+   "year": 1993,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c7792bb3d15a6423a55a630a452c081c/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 89809509,
+   "artist": "Linga",
+   "title": "Nāc man līdz",
+   "year": 1994,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d4ca4d19b72d6dd2f723341e6146ebea/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 111492188,
+   "artist": "Labvēlīgais Tips",
+   "title": "Alumīnija cūka",
+   "year": 1995,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e50a130580cf3af1dce66fbfc1e9d7ef/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 1440637,
+   "artist": "Prāta Vētra",
+   "title": "Lidmašīnas",
+   "year": 1995,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a5e83d19fe9d7ef0c3e18c852480002d/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 78298795,
+   "artist": "Jauns Mēness",
+   "title": "Horizonts",
+   "year": 1996,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bd43b12633297470b5a689ca970ba4ed/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 824088532,
+   "artist": "Jauns Mēness",
+   "title": "Ai, jel manu vieglu prātu",
+   "year": 1997,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f28755d2ca885989bf19054975ebf080/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 2000570,
+   "artist": "Līvi",
+   "title": "Piedod man",
+   "year": 1997,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3d6d2d42291da9b172bf119c2a7e1ce2/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 1969436,
+   "artist": "Prāta Vētra",
+   "title": "Mans draugs",
+   "year": 1997,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/113283b6b3c724044feaac5275402870/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 88338443,
+   "artist": "bet bet",
+   "title": "Kāpēc man nav sarkans mersedess",
+   "year": 1997,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/16831fccf7c1b96379367526bc686730/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 110392020,
+   "artist": "Prāta Vētra",
+   "title": "Puse no sirds",
+   "year": 1998,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/955d6fcbfa19d16515f4fe6ecc7300fd/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 89754463,
+   "artist": "Igo",
+   "title": "Bet dzīvē viss ir savādāk",
+   "year": 1999,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f327f21e594789a77e5c795e53e909f6/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 93615280,
+   "artist": "Gunārs Kalniņš & Kristena",
+   "title": "Baltā dziesma",
+   "year": 2000,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b0a5f993cf04ea1e2877d0fd503a1738/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 84707707,
+   "artist": "Prāta Vētra",
+   "title": "My Star",
+   "year": 2000,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7b57f84a63676b00096aa445ba7b7d97/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 88287871,
+   "artist": "Tumsa",
+   "title": "Lietus dārzs",
+   "year": 2000,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/578d6fe4e0b4eac9c5efe9f04ede9627/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 111681148,
+   "artist": "Labvēlīgais Tips",
+   "title": "Koka klucis Konstantīns",
+   "year": 2001,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/865efd96615fff80d061eb75f3512e9c/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 1613934,
+   "artist": "Prāta Vētra",
+   "title": "Maybe",
+   "year": 2001,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ff4758f242050f7a8f175228228a1c7c/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 834682562,
+   "artist": "Ainars Mielavs",
+   "title": "Tu saviļņoji mani",
+   "year": 2002,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/156b903548f8db14789d904833f36d55/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 127167411,
+   "artist": "Lauris Reiniks",
+   "title": "Sirds sadeg neparasti",
+   "year": 2002,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ac16afd3260144e748a5c09b48405a4d/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 1697441,
+   "artist": "Marie N",
+   "title": "I Wanna",
+   "year": 2002,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/68af168cd90609be567d90894c9c849a/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 112854318,
+   "artist": "Prāta Vētra",
+   "title": "Plaukstas lieluma pavasaris",
+   "year": 2003,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6d5eacb755bbceed2feb47cd1a7cedb5/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 2076713977,
+   "artist": "Z-Scars",
+   "title": "Tu tuvojies sev",
+   "year": 2003,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1dd1997734960b938767ae0a0f6fd055/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 1842663247,
+   "artist": "Dzelzs Vilks",
+   "title": "Tev oranži mati",
+   "year": 2004,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ada21468d861555195d97d1b18f0d9a9/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 76221477,
+   "artist": "Fomins & Kleins",
+   "title": "Dziesma par laimi",
+   "year": 2004,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/928b3270271a12e80e9e220cefada6e6/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 1290979,
+   "artist": "Tumsa",
+   "title": "Kad Ēģiptē sniegs",
+   "year": 2004,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7fbb857c68174a04d23e241970640ee8/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 1869813,
+   "artist": "Borowa MC",
+   "title": "Vysskaistuokajai meitiņai",
+   "year": 2005,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5893646dcc01a7513ec18d199517f78b/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 89754681,
+   "artist": "Labvēlīgais Tips",
+   "title": "Pīrādziņ, nāc ārā",
+   "year": 2005,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/58206cb9336364d54f13d3db416845e3/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 8263121,
+   "artist": "Walters & Kazha",
+   "title": "The War Is Not Over",
+   "year": 2005,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/77ace30d74615add2610ac6a16ddbc29/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 1761344,
+   "artist": "Tumsa",
+   "title": "Un pirms mēs aizmigām",
+   "year": 2006,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8262040423d61930481db075350a8965/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 1952965,
+   "artist": "Andris Ērglis & Cacao",
+   "title": "Ripoja akmens",
+   "year": 2007,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6c6387f9ab900a698b9a1934c24cf8fe/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 62297198,
+   "artist": "Intars Busulis",
+   "title": "Brīvdiena",
+   "year": 2008,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5284f9a74384b2654a13b04b0ad9be3b/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 102566846,
+   "artist": "Prāta Vētra",
+   "title": "Ja tikai uz mani tu paskatītos",
+   "year": 2008,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bc82fac22b319d67fa505d768794a0aa/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 102566860,
+   "artist": "Prāta Vētra & Gustavo",
+   "title": "Tur kaut kam ir jābūt",
+   "year": 2008,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bc82fac22b319d67fa505d768794a0aa/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 2781592782,
+   "artist": "Instrumenti",
+   "title": "Apēst tevi",
+   "year": 2009,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5c0e98d0d82ac5bfacab50a643c58781/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 2781592772,
+   "artist": "Instrumenti",
+   "title": "Zemeslodes",
+   "year": 2009,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5c0e98d0d82ac5bfacab50a643c58781/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 78298633,
+   "artist": "Musiqq",
+   "title": "Abrakadabra",
+   "year": 2009,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5ebe9c0bd694aeba617155235b290954/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 416946712,
+   "artist": "Lauris Reiniks",
+   "title": "Es skrienu",
+   "year": 2010,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0eed86410773246ef9b9438667692714/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 78298628,
+   "artist": "Musiqq",
+   "title": "Dzimšanas diena",
+   "year": 2010,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5ebe9c0bd694aeba617155235b290954/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 63885158,
+   "artist": "Nikolajs Puzikovs",
+   "title": "Dievs Tevi mīl",
+   "year": 2010,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/012ef9737909275fbbf78d77eaf60508/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 10704649,
+   "artist": "Musiqq",
+   "title": "Angel in Disguise",
+   "year": 2011,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b67ed37367215cc6a4b18cb3e1dd6d2c/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 75685155,
+   "artist": "Otra Puse & Aija Andrejeva",
+   "title": "Ave Pali",
+   "year": 2011,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4e20d5950de4ba41ab16214b1f1be281/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 61413306,
+   "artist": "Bermudu Divstūris",
+   "title": "Disko",
+   "year": 2012,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2f226054e476969a67a12f5a1e04265f/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 78329894,
+   "artist": "Dons",
+   "title": "Signāls",
+   "year": 2012,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2b9b1a1093f69eb9e94536d8f94990c6/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 102566950,
+   "artist": "Prāta Vētra",
+   "title": "Vēl viena klusā daba",
+   "year": 2012,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c696f47459f3d6b06406334619de45f8/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 75685151,
+   "artist": "Otra Puse & Antra Stafecka",
+   "title": "Uzzīmē mani",
+   "year": 2013,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4e20d5950de4ba41ab16214b1f1be281/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 84704477,
+   "artist": "Bermudu Divstūris",
+   "title": "Tequila Bomb",
+   "year": 2014,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/634703542c26d85d5bcfc2c4b0fa64c1/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 123073266,
+   "artist": "Aminata",
+   "title": "Love Injected",
+   "year": 2015,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0fdff311e5b43e773a00393283413032/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 98608820,
+   "artist": "Prāta Vētra",
+   "title": "Ziemu apēst",
+   "year": 2015,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3156db3bdaa4d381bfd370b424f0238b/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 1384707162,
+   "artist": "The Sound Poets",
+   "title": "Viss var mainīties",
+   "year": 2015,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/070263ef6a54a82e7d5a52278f9f8e1a/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 141904431,
+   "artist": "Intars Busulis",
+   "title": "Nākamā pietura – depo",
+   "year": 2016,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4e0e3c722e43a2b85b620355b987f710/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 118714324,
+   "artist": "Justs",
+   "title": "Heartbeat",
+   "year": 2016,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/00a212b03b6c45ae475e3fd7a1a3b21e/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 126900879,
+   "artist": "Prāta Vētra & Musiqq",
+   "title": "Debesis iekrita tevī",
+   "year": 2016,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fd2d42fee7f07c1167aeee3a16bc9faf/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 140431773,
+   "artist": "Triana Park",
+   "title": "Line",
+   "year": 2017,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/85d181264289c00eb74c6088edbeb28c/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 460651592,
+   "artist": "Dons & Ozols",
+   "title": "Salauzta sirds",
+   "year": 2018,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8c8628d331dd678e731b7630c98d08a1/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 484038622,
+   "artist": "Prāta Vētra",
+   "title": "Ogles",
+   "year": 2018,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bc43e7f4d0b2df66f576d7febd06af20/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 664574382,
+   "artist": "Dons",
+   "title": "Es nāktu mājās",
+   "year": 2019,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7f1556df9d63370473c0c4be97bf54f1/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 2537028231,
+   "artist": "Instrumenti & Prāta Vētra",
+   "title": "Te saule aust",
+   "year": 2019,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/733f8fa6ac8cb3c20ecbbf38116f668f/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 990843512,
+   "artist": "Carnival Youth",
+   "title": "Vasara bez internetiem",
+   "year": 2020,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e03411e9e6d298c94bb4a7d53a51d8d4/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 885426682,
+   "artist": "Intars Busulis",
+   "title": "Dejo vientulību",
+   "year": 2020,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1e46c30774e447bdadfdb6ded60ff341/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 1526812632,
+   "artist": "Prāta Vētra & Tautumeitas",
+   "title": "Tur, kur Dieva kamanas slīd",
+   "year": 2021,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/2a81fbdfba0338ce8b86c71d249c0b97/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 1616781732,
+   "artist": "Citi Zēni",
+   "title": "Eat Your Salad",
+   "year": 2022,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/80371b76fdc6a53ef3459a5043f24572/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 1796656987,
+   "artist": "Citi Zēni",
+   "title": "Lieka štuka",
+   "year": 2022,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8339ead8b345aaf5e140e71678b7e193/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 2439505135,
+   "artist": "Dons",
+   "title": "Lauzto šķēpu karaļvalsts",
+   "year": 2023,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b7ad0ad480d33dd5081f5d0590fe5bbf/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 2118705497,
+   "artist": "Sudden Lights",
+   "title": "Aijā",
+   "year": 2023,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/165ba9e5d165f8a04a5eeea78360c451/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 2936548291,
+   "artist": "Antra Stafecka & Jumprava",
+   "title": "Baltu dzīvi nodzīvot",
+   "year": 2024,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4e81d27a640d11741e127c3b90dd50b7/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 3110538851,
+   "artist": "Tautumeitas",
+   "title": "Bur man laimi",
+   "year": 2024,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cdb324861c402cff9ed37a34a0934d2d/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 3607258872,
+   "artist": "Dons",
+   "title": "Tuvums",
+   "year": 2025,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ceac25222584e2dc5d9f1d9bd624b41b/250x250-000000-80-0-0.jpg"
+  }
+ ]
+}

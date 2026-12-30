@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f1020">
+  <meta name="robots" content="noindex">
+  <title>Player</title>
+  <link rel="icon" href="assets/icon.svg">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div class="player">
+    <header>
+      <a href="./">← Home</a>
+      <span id="counter"></span>
+    </header>
+
+    <main>
+      <div class="disc-wrap" id="discWrap">
+        <svg class="ring" viewBox="0 0 100 100" aria-hidden="true">
+          <circle class="track" cx="50" cy="50" r="47"></circle>
+          <circle class="progress" id="progress" cx="50" cy="50" r="47"></circle>
+        </svg>
+        <button class="disc" id="disc" aria-label="Play">
+          <span class="icon" id="discIcon"></span>
+        </button>
+      </div>
+
+      <div class="reveal-card hidden" id="revealCard">
+        <div class="artist" id="rArtist"></div>
+        <div class="year" id="rYear"></div>
+        <div class="title" id="rTitle"></div>
+      </div>
+
+      <p class="status" id="status">Scan a card to start</p>
+
+      <div class="controls">
+        <button class="btn secondary hidden" id="revealBtn">Reveal</button>
+        <button class="btn primary" id="scanBtn">Scan card</button>
+      </div>
+    </main>
+  </div>
+
+  <div class="scanner hidden" id="scanner">
+    <video id="video" playsinline muted></video>
+    <div class="frame"></div>
+    <div class="bar">
+      <div id="scanMsg">Point the camera at the QR code</div>
+      <button class="btn ghost" id="cancelScan">Cancel</button>
+    </div>
+  </div>
+
+  <audio id="audio" preload="auto"></audio>
+
+  <script src="vendor/jsQR.min.js"></script>
+  <script type="module" src="js/play.js"></script>
+</body>
+</html>

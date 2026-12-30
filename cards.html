@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Card maker</title>
+  <link rel="icon" href="assets/icon.svg">
+  <link rel="stylesheet" href="css/app.css">
+  <style id="page-size"></style>
+</head>
+<body class="maker">
+  <div class="wrap">
+    <p><a href="./">← Home</a></p>
+    <h1>Card maker</h1>
+    <p class="sub">Edit the song list, then print double-sided cards (63 × 88 mm, 9 per page).</p>
+
+    <section>
+      <h2>Deck</h2>
+      <div class="row">
+        <button class="btn" id="loadDefault">Load Latvian deck</button>
+        <label class="btn" style="margin:0">Import CSV / JSON<input type="file" id="importFile" accept=".csv,.json" hidden></label>
+        <button class="btn" id="exportCsv">Export CSV</button>
+        <button class="btn" id="exportJson">Export JSON</button>
+        <button class="btn" id="clearDeck">Clear</button>
+      </div>
+      <p class="hint">CSV columns: <code>artist,title,year,deezer_id</code>. Your edits are saved in this browser automatically.</p>
+    </section>
+
+    <section>
+      <h2>Add a song</h2>
+      <div class="row">
+        <div class="grow">
+          <label for="q">Search Deezer (artist and/or song)</label>
+          <input id="q" placeholder="e.g. Prāta Vētra Ziema" autocomplete="off">
+        </div>
+        <button class="btn primary" id="searchBtn">Search</button>
+      </div>
+      <p class="hint">Deezer often shows the date of a re-release or compilation, so check the original year before printing.</p>
+      <div class="results" id="results"></div>
+    </section>
+
+    <section>
+      <h2>Songs <span id="count" style="color:#6b6d8f;font-weight:500"></span></h2>
+      <div id="dupWarn" class="warn hidden"></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th></th><th>Year</th><th>Artist</th><th>Title</th><th>Deezer ID</th><th></th></tr></thead>
+          <tbody id="songs"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Print settings</h2>
+      <div class="grid-settings">
+        <div>
+          <label for="deckName">Name on card backs</label>
+          <input id="deckName">
+        </div>
+        <div>
+          <label for="playerUrl">Player URL (what the QR codes open; leave empty for automatic)</label>
+          <input id="playerUrl" placeholder="https://you.github.io/music-game/play.html">
+        </div>
+        <div>
+          <label for="paper">Paper</label>
+          <select id="paper"><option value="a4">A4</option><option value="letter">US Letter</option></select>
+        </div>
+        <div>
+          <label for="flip">Duplex printing flips on</label>
+          <select id="flip"><option value="long">Long edge (default)</option><option value="short">Short edge</option></select>
+        </div>
+        <div>
+          <label for="backColor">Card back colour</label>
+          <input id="backColor" type="color" value="#1b1c3a" style="height:40px;padding:4px">
+        </div>
+        <div>
+          <label>&nbsp;</label>
+          <label style="display:flex;gap:8px;align-items:center;color:inherit;font-size:14px"><input type="checkbox" id="inkSaver" style="width:auto"> Ink saver (white fronts)</label>
+          <label style="display:flex;gap:8px;align-items:center;color:inherit;font-size:14px"><input type="checkbox" id="cutLines" style="width:auto" checked> Dashed cut lines</label>
+        </div>
+      </div>
+      <div id="urlWarn" class="warn hidden" style="margin-top:12px"></div>
+      <h2 style="margin-top:18px">Preview</h2>
+      <div class="preview-strip" id="preview"></div>
+      <div class="row" style="margin-top:14px">
+        <button class="btn primary" id="printBtn">Print cards</button>
+        <button class="btn" id="testQr">Open first card in player</button>
+      </div>
+      <p class="hint">Use desktop Chrome or Edge to print. In the print dialog, choose <b>scale 100% / actual size</b>, <b>no margins</b>, turn on <b>background graphics</b>, and set double-sided printing to the edge chosen above. Do a single test sheet first to check the backs line up. Cut along each card’s dashed outline (there’s a small gap between cards).</p>
+    </section>
+  </div>
+
+  <div id="print-root"></div>
+  <audio id="audio"></audio>
+
+  <script src="vendor/qrcode.min.js"></script>
+  <script type="module" src="js/cards.js"></script>
+</body>
+</html>
