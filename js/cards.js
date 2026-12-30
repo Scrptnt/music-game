@@ -534,5 +534,6 @@ $('testQr').onclick = () => {
   if (qs.has('flip')) state.settings.flip = qs.get('flip');
   if (qs.has('style')) state.settings.style = qs.get('style');
   if (qs.has('mix')) state.settings.mixYears = qs.get('mix') === '1';
+  if (qs.has('player')) state.settings.playerUrl = qs.get('player');
   if (qs.has('printtest')) { buildPrint(); document.body.dataset.ready = '1'; }
 })();

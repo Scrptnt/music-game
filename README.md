@@ -50,7 +50,7 @@ To develop locally, run `python3 -m http.server 8000` and open http://localhost:
 
 `print/uzmini-nu-cards-paper-A4.pdf` is the **coloured-paper** version for black-only (laser) printers: every card front has the same black halftone-dot fade, the backs have record grooves, and the paper supplies the colour. The card order is shuffled (deterministically) so each sheet mixes all eras; you can use any mix of paper colours without the colour hinting at the year. In the card maker this is *Print style → Coloured paper* plus *Mix years across sheets*.
 
-Both are linked from the card maker. After changing the deck, push, wait for Pages to update, then run `scripts/make_pdf.sh` and commit the new PDFs.
+Both are linked from the card maker. After changing the deck, run `scripts/make_pdf.sh` (renders locally, QR codes point to the live player) and commit the new PDFs.
 
 ## Printing tips
 
