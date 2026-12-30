@@ -1,5 +1,5 @@
 import { search, encodeCard, getTrack } from './deezer.js';
-import { decadeColor, textOn } from './colors.js';
+import { yearColor, textOn } from './colors.js';
 import { SILENCE } from './silence.js';
 
 const $ = (id) => document.getElementById(id);
@@ -11,7 +11,7 @@ const defaultPlayerUrl = new URL('play.html', location.href).href.split('#')[0];
 let state = {
   songs: [],
   settings: {
-    deckName: 'Dziesmu laiks',
+    deckName: 'UZMINI NU',
     playerUrl: '', // '' = automatic (this site's play.html)
     paper: 'a4',
     flip: 'long',
@@ -258,7 +258,7 @@ function cardUrl(s) {
 function frontEl(s) {
   const el = document.createElement('div');
   el.className = 'pcard front' + (state.settings.inkSaver ? ' ink-saver' : '');
-  el.style.setProperty('--card-bg', decadeColor(s.year));
+  el.style.setProperty('--card-bg', yearColor(s.year));
   const a = document.createElement('div');
   a.className = 'artist' + (s.artist.length > 28 ? ' long' : '');
   a.textContent = s.artist;
@@ -471,6 +471,8 @@ $('testQr').onclick = () => {
   if (!loadSaved()) {
     try { await loadDefaultDeck(); save(); } catch { /* deck file missing: start empty */ }
   }
+  // Saves from before the deck was named keep the old default; switch them over.
+  if (!state.settings.deckNameEdited && state.settings.deckName === 'Dziesmu laiks') state.settings.deckName = 'UZMINI NU';
   // Older saves stored the automatic URL; treat that as "automatic" again.
   if (state.settings.playerUrl === defaultPlayerUrl) state.settings.playerUrl = '';
   renderSettings();

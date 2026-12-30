@@ -4,7 +4,7 @@
 
 A printable music-guessing card game. Each card has:
 
-- **Front:** artist (top), release year (big, middle), song title (bottom), coloured by decade.
+- **Front:** artist (top), release year (big, middle), song title (bottom), coloured along an old-to-new colour gradient.
 - **Back:** a QR code. Scanning it plays a 30-second preview of the song without showing what it is.
 
 There are no rules built in. Use the cards however you like.
@@ -29,7 +29,7 @@ There are no rules built in. Use the cards however you like.
 - `decks/latvian.json` is the deck the card maker loads. To rebuild it after editing the CSV, run:
 
   ```sh
-  python3 scripts/resolve_deck.py songs/latvian.csv decks/latvian.json "Dziesmu laiks"
+  python3 scripts/resolve_deck.py songs/latvian.csv decks/latvian.json "UZMINI NU"
   ```
 
   The script checks that every Deezer ID still has a preview. If one doesn't, it searches Deezer for a replacement.

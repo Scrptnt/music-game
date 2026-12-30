@@ -1,5 +1,5 @@
 import { getTrack, parseCard } from './deezer.js';
-import { decadeColor } from './colors.js';
+import { yearColor } from './colors.js';
 import { SILENCE } from './silence.js';
 
 const $ = (id) => document.getElementById(id);
@@ -219,7 +219,7 @@ revealBtn.addEventListener('click', () => {
   $('rArtist').textContent = t.artist?.name || '';
   $('rTitle').textContent = t.title || '';
   $('rYear').textContent = year;
-  revealCard.style.setProperty('--card-bg', decadeColor(year));
+  revealCard.style.setProperty('--card-bg', yearColor(year));
   revealCard.classList.remove('hidden');
   $('discWrap').classList.add('hidden');
   revealBtn.textContent = 'Hide';
