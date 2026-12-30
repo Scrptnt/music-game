@@ -7,7 +7,7 @@ SITE="${SITE:-https://scrptnt.github.io/music-game}"
 cd "$(dirname "$0")/.."
 build() { # $1 = output file, $2 = extra query
   PROFILE="$(mktemp -d)"   # fresh profile = default deck, no saved edits
-  "$CHROME" --headless=new --disable-gpu --no-pdf-header-footer --virtual-time-budget=30000 \
+  "$CHROME" --headless=new --disable-gpu --no-pdf-header-footer --timeout=8000 \
     --user-data-dir="$PROFILE" --print-to-pdf="$1" "$SITE/cards.html?printtest&paper=a4$2"
   rm -rf "$PROFILE"
   echo "Wrote $1"

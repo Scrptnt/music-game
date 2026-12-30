@@ -276,12 +276,11 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .pcard.paper { background: transparent; color: #111; }
 .pcard.front.paper > div { position: relative; z-index: 1; }
 .pcard.front.paper .year { color: #111; }
-.pcard.front.paper { --halo: #fff; }
-.maker .preview-strip .pcard.front.paper { --halo: var(--paper-tint, #f4e9b5); }
+.pcard.paper { --halo: #fff; }
+.maker .preview-strip .pcard.paper { --halo: var(--paper-tint, #f4e9b5); }
 /* Unprinted halo around artist/title so the dot pattern never touches the letters. */
 .pcard.front.paper .artist, .pcard.front.paper .title {
-  text-shadow: 0.35mm 0 var(--halo), -0.35mm 0 var(--halo), 0 0.35mm var(--halo), 0 -0.35mm var(--halo),
-    0.25mm 0.25mm var(--halo), -0.25mm 0.25mm var(--halo), 0.25mm -0.25mm var(--halo), -0.25mm -0.25mm var(--halo);
+  -webkit-text-stroke: 0.7mm var(--halo); paint-order: stroke fill; /* vector halo (text-shadow would be rasterised) */
 }
 .maker .preview-strip .pcard.paper { background: var(--paper-tint, #f4e9b5); } /* on-screen paper simulation only */
 
