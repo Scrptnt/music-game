@@ -310,11 +310,25 @@
    "cover": "https://cdn-images.dzcdn.net/images/cover/c7792bb3d15a6423a55a630a452c081c/250x250-000000-80-0-0.jpg"
   },
   {
+   "id": 78276857,
+   "artist": "100. debija",
+   "title": "Kā brīnums",
+   "year": 1994,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a7977dc969a44a2cdf694e374e747439/250x250-000000-80-0-0.jpg"
+  },
+  {
    "id": 89809509,
    "artist": "Linga",
    "title": "Nāc man līdz",
    "year": 1994,
    "cover": "https://cdn-images.dzcdn.net/images/cover/d4ca4d19b72d6dd2f723341e6146ebea/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 78279333,
+   "artist": "100. debija",
+   "title": "Man dimantu nav",
+   "year": 1995,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/29f49c37b495d7e0ff72e5badf0183ea/250x250-000000-80-0-0.jpg"
   },
   {
    "id": 111492188,
@@ -329,6 +343,13 @@
    "title": "Lidmašīnas",
    "year": 1995,
    "cover": "https://cdn-images.dzcdn.net/images/cover/a5e83d19fe9d7ef0c3e18c852480002d/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 78276278,
+   "artist": "100. debija",
+   "title": "Sen jau viss",
+   "year": 1996,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0a4401a84306bea22b1e16758a5a6fa0/250x250-000000-80-0-0.jpg"
   },
   {
    "id": 78298795,
@@ -359,11 +380,25 @@
    "cover": "https://cdn-images.dzcdn.net/images/cover/113283b6b3c724044feaac5275402870/250x250-000000-80-0-0.jpg"
   },
   {
+   "id": 1362486562,
+   "artist": "Tranzīts",
+   "title": "Nevaru būt balts",
+   "year": 1997,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8bdd8e2b06ba6a6eb11d5c66f6aa9447/250x250-000000-80-0-0.jpg"
+  },
+  {
    "id": 88338443,
    "artist": "bet bet",
    "title": "Kāpēc man nav sarkans mersedess",
    "year": 1997,
    "cover": "https://cdn-images.dzcdn.net/images/cover/16831fccf7c1b96379367526bc686730/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 112260720,
+   "artist": "100. debija",
+   "title": "Kā viņa mani mīl",
+   "year": 1998,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e978f3c7d8c1892a7ad860862c28296d/250x250-000000-80-0-0.jpg"
   },
   {
    "id": 110392020,
@@ -380,11 +415,25 @@
    "cover": "https://cdn-images.dzcdn.net/images/cover/f327f21e594789a77e5c795e53e909f6/250x250-000000-80-0-0.jpg"
   },
   {
+   "id": 111202658,
+   "artist": "A-Eiropa",
+   "title": "Tuvumā, tālumā",
+   "year": 2000,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8c19dcef31815d52e046343beac1f0f3/250x250-000000-80-0-0.jpg"
+  },
+  {
    "id": 93615280,
    "artist": "Gunārs Kalniņš & Kristena",
    "title": "Baltā dziesma",
    "year": 2000,
    "cover": "https://cdn-images.dzcdn.net/images/cover/b0a5f993cf04ea1e2877d0fd503a1738/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 1297255102,
+   "artist": "Ozols & RDK",
+   "title": "Rajons",
+   "year": 2000,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/186f59e25820bbdd02de305b686c1a07/250x250-000000-80-0-0.jpg"
   },
   {
    "id": 84707707,
@@ -401,11 +450,32 @@
    "cover": "https://cdn-images.dzcdn.net/images/cover/578d6fe4e0b4eac9c5efe9f04ede9627/250x250-000000-80-0-0.jpg"
   },
   {
+   "id": 127166695,
+   "artist": "A-Eiropa",
+   "title": "Meitenes Rīgā",
+   "year": 2001,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8b476b573098f38f7621be864cf52bef/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 84081169,
+   "artist": "Arnis Mednis",
+   "title": "Too Much",
+   "year": 2001,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9cc544abdeaf8e66f7ba9d65e2a8e012/250x250-000000-80-0-0.jpg"
+  },
+  {
    "id": 111681148,
    "artist": "Labvēlīgais Tips",
    "title": "Koka klucis Konstantīns",
    "year": 2001,
    "cover": "https://cdn-images.dzcdn.net/images/cover/865efd96615fff80d061eb75f3512e9c/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 1297254992,
+   "artist": "Ozols & Astra",
+   "title": "Cīņa",
+   "year": 2001,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/186f59e25820bbdd02de305b686c1a07/250x250-000000-80-0-0.jpg"
   },
   {
    "id": 1613934,
@@ -422,6 +492,20 @@
    "cover": "https://cdn-images.dzcdn.net/images/cover/156b903548f8db14789d904833f36d55/250x250-000000-80-0-0.jpg"
   },
   {
+   "id": 1362493422,
+   "artist": "GACHO",
+   "title": "Attiecības",
+   "year": 2002,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3c47d0ffa2a450f89dbaa42eb2403645/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 2846386752,
+   "artist": "Gustavo",
+   "title": "Jau-tā-jums",
+   "year": 2002,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/20132eac69d32cd633ba368e4c408942/250x250-000000-80-0-0.jpg"
+  },
+  {
    "id": 127167411,
    "artist": "Lauris Reiniks",
    "title": "Sirds sadeg neparasti",
@@ -436,11 +520,39 @@
    "cover": "https://cdn-images.dzcdn.net/images/cover/68af168cd90609be567d90894c9c849a/250x250-000000-80-0-0.jpg"
   },
   {
+   "id": 108476550,
+   "artist": "Device",
+   "title": "Vai tad tev",
+   "year": 2003,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/75b7b40fc6738f266b4b22f11355d44d/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 2841135462,
+   "artist": "Gustavo & Čižiks",
+   "title": "E.V.I.T.A.",
+   "year": 2003,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fd7d31d3944885ede7ab2b5c0b624f61/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 138526411,
+   "artist": "Ozols & Fredijs",
+   "title": "Pārdaugava",
+   "year": 2003,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9b1b99c150a498e8d0ab738375a60865/250x250-000000-80-0-0.jpg"
+  },
+  {
    "id": 112854318,
    "artist": "Prāta Vētra",
    "title": "Plaukstas lieluma pavasaris",
    "year": 2003,
    "cover": "https://cdn-images.dzcdn.net/images/cover/6d5eacb755bbceed2feb47cd1a7cedb5/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 95287346,
+   "artist": "UFO",
+   "title": "Pastum, pastum, pietupies",
+   "year": 2003,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/0a1170be7ae8475c5fb1765c7928d3e7/250x250-000000-80-0-0.jpg"
   },
   {
    "id": 2076713977,
@@ -506,6 +618,13 @@
    "cover": "https://cdn-images.dzcdn.net/images/cover/6c6387f9ab900a698b9a1934c24cf8fe/250x250-000000-80-0-0.jpg"
   },
   {
+   "id": 103179412,
+   "artist": "DJ Ella",
+   "title": "Shine Like a Superstar",
+   "year": 2008,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/65789e4e48e0afbc511747173e8e038d/250x250-000000-80-0-0.jpg"
+  },
+  {
    "id": 62297198,
    "artist": "Intars Busulis",
    "title": "Brīvdiena",
@@ -525,6 +644,13 @@
    "title": "Tur kaut kam ir jābūt",
    "year": 2008,
    "cover": "https://cdn-images.dzcdn.net/images/cover/bc82fac22b319d67fa505d768794a0aa/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 78999351,
+   "artist": "Aisha",
+   "title": "Lelle",
+   "year": 2009,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d7837a297c13d06af9479be8dacfb1ec/250x250-000000-80-0-0.jpg"
   },
   {
    "id": 2781592782,
@@ -548,6 +674,20 @@
    "cover": "https://cdn-images.dzcdn.net/images/cover/5ebe9c0bd694aeba617155235b290954/250x250-000000-80-0-0.jpg"
   },
   {
+   "id": 78999350,
+   "artist": "PeR & Mārtiņš Freimanis",
+   "title": "Bums",
+   "year": 2009,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d7837a297c13d06af9479be8dacfb1ec/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 79831548,
+   "artist": "Candy & Roberts Lejasmeijers",
+   "title": "Rīts ir tālu vēl",
+   "year": 2010,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/019bd8150666160a06750c19f05e8454/250x250-000000-80-0-0.jpg"
+  },
+  {
    "id": 416946712,
    "artist": "Lauris Reiniks",
    "title": "Es skrienu",
@@ -562,11 +702,25 @@
    "cover": "https://cdn-images.dzcdn.net/images/cover/5ebe9c0bd694aeba617155235b290954/250x250-000000-80-0-0.jpg"
   },
   {
+   "id": 78298636,
+   "artist": "Musiqq",
+   "title": "No 10-10",
+   "year": 2010,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5ebe9c0bd694aeba617155235b290954/250x250-000000-80-0-0.jpg"
+  },
+  {
    "id": 63885158,
    "artist": "Nikolajs Puzikovs",
    "title": "Dievs Tevi mīl",
    "year": 2010,
    "cover": "https://cdn-images.dzcdn.net/images/cover/012ef9737909275fbbf78d77eaf60508/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 102443686,
+   "artist": "GACHO",
+   "title": "Kas tu esi?",
+   "year": 2011,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1695ab429e33863f3dc5e3566fd69081/250x250-000000-80-0-0.jpg"
   },
   {
    "id": 10704649,
@@ -618,11 +772,25 @@
    "cover": "https://cdn-images.dzcdn.net/images/cover/634703542c26d85d5bcfc2c4b0fa64c1/250x250-000000-80-0-0.jpg"
   },
   {
+   "id": 91275840,
+   "artist": "Bermudu Divstūris",
+   "title": "Ballējam neguļam",
+   "year": 2014,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/44bf40ffefe1e5871b79dc2cf379cdc8/250x250-000000-80-0-0.jpg"
+  },
+  {
    "id": 123073266,
    "artist": "Aminata",
    "title": "Love Injected",
    "year": 2015,
    "cover": "https://cdn-images.dzcdn.net/images/cover/0fdff311e5b43e773a00393283413032/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 98251538,
+   "artist": "Olas",
+   "title": "Dzīvoju pie mammas",
+   "year": 2015,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8adf3c42e17f44dac697f6c656eae4ef/250x250-000000-80-0-0.jpg"
   },
   {
    "id": 98608820,
@@ -653,6 +821,13 @@
    "cover": "https://cdn-images.dzcdn.net/images/cover/00a212b03b6c45ae475e3fd7a1a3b21e/250x250-000000-80-0-0.jpg"
   },
   {
+   "id": 133479050,
+   "artist": "Mesa & Agnese Rakovska",
+   "title": "Mūžīgais dzinējs",
+   "year": 2016,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e563be39f106f403076c7c6c8d66f3d2/250x250-000000-80-0-0.jpg"
+  },
+  {
    "id": 126900879,
    "artist": "Prāta Vētra & Musiqq",
    "title": "Debesis iekrita tevī",
@@ -681,6 +856,20 @@
    "cover": "https://cdn-images.dzcdn.net/images/cover/bc43e7f4d0b2df66f576d7febd06af20/250x250-000000-80-0-0.jpg"
   },
   {
+   "id": 1009282952,
+   "artist": "ansis & Kristīne Pāže",
+   "title": "Zemes stunda",
+   "year": 2018,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/a72db4476dfc53e5284a18560a537eee/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 803469562,
+   "artist": "Bermudu Divstūris",
+   "title": "#Sarkanbaltsarkanais",
+   "year": 2019,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7722b5ab903302f127d8e6dda3d4ea72/250x250-000000-80-0-0.jpg"
+  },
+  {
    "id": 664574382,
    "artist": "Dons",
    "title": "Es nāktu mājās",
@@ -695,11 +884,25 @@
    "cover": "https://cdn-images.dzcdn.net/images/cover/733f8fa6ac8cb3c20ecbbf38116f668f/250x250-000000-80-0-0.jpg"
   },
   {
+   "id": 698067962,
+   "artist": "Singapūras Satīns",
+   "title": "Piededzini mann",
+   "year": 2019,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1c3ebf03bc85b0d6796e8f3cd9f38f75/250x250-000000-80-0-0.jpg"
+  },
+  {
    "id": 990843512,
    "artist": "Carnival Youth",
    "title": "Vasara bez internetiem",
    "year": 2020,
    "cover": "https://cdn-images.dzcdn.net/images/cover/e03411e9e6d298c94bb4a7d53a51d8d4/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 1079900482,
+   "artist": "Citi Zēni",
+   "title": "Vienmēr kavēju",
+   "year": 2020,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7b64a4598e4ac7badc10e10ae63606cf/250x250-000000-80-0-0.jpg"
   },
   {
    "id": 885426682,
@@ -709,11 +912,25 @@
    "cover": "https://cdn-images.dzcdn.net/images/cover/1e46c30774e447bdadfdb6ded60ff341/250x250-000000-80-0-0.jpg"
   },
   {
+   "id": 1513560972,
+   "artist": "Citi Zēni",
+   "title": "Limuzīns uz krīta",
+   "year": 2021,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9fbbbeff45177fe20089e1bbc825d845/250x250-000000-80-0-0.jpg"
+  },
+  {
    "id": 1526812632,
    "artist": "Prāta Vētra & Tautumeitas",
    "title": "Tur, kur Dieva kamanas slīd",
    "year": 2021,
    "cover": "https://cdn-images.dzcdn.net/images/cover/2a81fbdfba0338ce8b86c71d249c0b97/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 1756219097,
+   "artist": "Bermudu Divstūris & Apvedceļš",
+   "title": "Brāl' ar dzīvi nekaulē",
+   "year": 2022,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fc07074cd8156c378140887139acc06c/250x250-000000-80-0-0.jpg"
   },
   {
    "id": 1616781732,
@@ -730,11 +947,25 @@
    "cover": "https://cdn-images.dzcdn.net/images/cover/8339ead8b345aaf5e140e71678b7e193/250x250-000000-80-0-0.jpg"
   },
   {
+   "id": 2321929675,
+   "artist": "Citi Zēni & Labvēlīgais Tips",
+   "title": "Baļļīte",
+   "year": 2023,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/169f201a8eaabbc977450e82d587cc16/250x250-000000-80-0-0.jpg"
+  },
+  {
    "id": 2439505135,
    "artist": "Dons",
    "title": "Lauzto šķēpu karaļvalsts",
    "year": 2023,
    "cover": "https://cdn-images.dzcdn.net/images/cover/b7ad0ad480d33dd5081f5d0590fe5bbf/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 2174929797,
+   "artist": "Fiņķis & Patrisha",
+   "title": "Raķešu zinātne",
+   "year": 2023,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6286a15148fe694e753f0be09f1e9fdd/250x250-000000-80-0-0.jpg"
   },
   {
    "id": 2118705497,
@@ -751,6 +982,13 @@
    "cover": "https://cdn-images.dzcdn.net/images/cover/4e81d27a640d11741e127c3b90dd50b7/250x250-000000-80-0-0.jpg"
   },
   {
+   "id": 2688212902,
+   "artist": "Olas & Esmeralda",
+   "title": "Nārnija",
+   "year": 2024,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/5c4266f2752b5013b58c1f719bc35a5d/250x250-000000-80-0-0.jpg"
+  },
+  {
    "id": 3110538851,
    "artist": "Tautumeitas",
    "title": "Bur man laimi",
@@ -763,6 +1001,13 @@
    "title": "Tuvums",
    "year": 2025,
    "cover": "https://cdn-images.dzcdn.net/images/cover/ceac25222584e2dc5d9f1d9bd624b41b/250x250-000000-80-0-0.jpg"
+  },
+  {
+   "id": 3434899541,
+   "artist": "Fiņķis",
+   "title": "Baudam!",
+   "year": 2025,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1e4ddab395fd9a386f7d726ec52158f1/250x250-000000-80-0-0.jpg"
   }
  ]
 }

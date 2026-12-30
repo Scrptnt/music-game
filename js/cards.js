@@ -39,6 +39,7 @@ function loadSaved() {
     if (!raw) return false;
     const s = JSON.parse(raw);
     state.songs = Array.isArray(s.songs) ? s.songs : [];
+    state.songsEdited = !!s.songsEdited;
     state.settings = { ...state.settings, ...(s.settings || {}) };
     return true;
   } catch { return false; }
@@ -182,6 +183,7 @@ function renderSongs() {
         if (f === 'year') s.year = validYear(inp.value) ? Number(inp.value) : '';
         else if (f === 'id') { s.id = cleanId(inp.value); inp.value = s.id; }
         else s[f] = inp.value.trim();
+        state.songsEdited = true;
         save();
         renderCount();
         renderPreview();
@@ -190,6 +192,7 @@ function renderSongs() {
     });
     tr.querySelector('[data-act=del]').onclick = () => {
       state.songs.splice(state.songs.indexOf(s), 1);
+      state.songsEdited = true;
       save();
       renderAll();
     };
@@ -365,11 +368,12 @@ for (const [id, key, prop] of [
 
 $('loadDefault').onclick = async () => {
   if (state.songs.length && !confirm('Replace the current list with the Latvian deck?')) return;
-  try { await loadDefaultDeck(); save(); renderAll(); } catch (e) { alert(e.message); }
+  try { await loadDefaultDeck(); state.songsEdited = false; save(); renderAll(); } catch (e) { alert(e.message); }
 };
 $('clearDeck').onclick = () => {
   if (!confirm('Remove all songs?')) return;
   state.songs = [];
+  state.songsEdited = true;
   save();
   renderAll();
 };
@@ -392,6 +396,7 @@ $('importFile').onchange = async (e) => {
     }
     const replace = !state.songs.length || confirm(`Import ${songs.length} songs. OK = replace current list, Cancel = add to it.`);
     state.songs = replace ? songs : state.songs.concat(songs);
+    state.songsEdited = true;
     if (replace && parsed?.name) {
       state.settings.deckName = String(parsed.name);
       state.settings.deckNameEdited = true;
@@ -440,6 +445,7 @@ async function doSearch() {
         } catch { /* leave blank */ }
         pendingAdds.delete(id);
         if (state.songs.some((s) => s.id === id)) { addB.textContent = 'Added'; return; }
+        state.songsEdited = true;
         state.songs.push({ id, artist: t.artist.name, title: t.title_short || t.title, year, cover: t.album?.cover_medium || '' });
         save();
         renderAll();
@@ -474,8 +480,10 @@ $('testQr').onclick = () => {
 
 // ---------- init ----------
 (async function init() {
-  if (!loadSaved()) {
-    try { await loadDefaultDeck(); save(); } catch { /* deck file missing: start empty */ }
+  // Use the published deck unless this browser holds a list the user changed,
+  // so deck updates (new songs, corrected years) show up automatically.
+  if (!loadSaved() || !state.songsEdited) {
+    try { await loadDefaultDeck(); save(); } catch { /* deck file missing: keep what we have */ }
   }
   // Saves from before the deck was named keep the old default; switch them over.
   if (!state.settings.deckNameEdited && state.settings.deckName === 'Dziesmu laiks') state.settings.deckName = 'UZMINI NU';
