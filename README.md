@@ -46,7 +46,11 @@ To develop locally, run `python3 -m http.server 8000` and open http://localhost:
 
 ## Ready-to-print PDF
 
-`print/uzmini-nu-cards-A4.pdf` contains all cards of the standard deck (A4, fronts and mirrored backs). It's linked from the card maker. After changing the deck, push, wait for Pages to update, then run `scripts/make_pdf.sh` and commit the new PDF.
+`print/uzmini-nu-cards-A4.pdf` contains all cards of the standard deck (A4, fronts and mirrored backs) for a colour printer.
+
+`print/uzmini-nu-cards-paper-A4.pdf` is the **coloured-paper** version for black-only (laser) printers: every card front has the same black halftone-dot fade, the backs have record grooves, and the paper supplies the colour. The card order is shuffled (deterministically) so each sheet mixes all eras; you can use any mix of paper colours without the colour hinting at the year. In the card maker this is *Print style → Coloured paper* plus *Mix years across sheets*.
+
+Both are linked from the card maker. After changing the deck, push, wait for Pages to update, then run `scripts/make_pdf.sh` and commit the new PDFs.
 
 ## Printing tips
 

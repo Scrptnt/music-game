@@ -63,6 +63,10 @@
           <input id="playerUrl" placeholder="https://you.github.io/music-game/play.html">
         </div>
         <div>
+          <label for="style">Print style</label>
+          <select id="style"><option value="color">Colour printer (coloured cards)</option><option value="paper">Coloured paper (black ink only)</option></select>
+        </div>
+        <div>
           <label for="paper">Paper</label>
           <select id="paper"><option value="a4">A4</option><option value="letter">US Letter</option></select>
         </div>
@@ -78,13 +82,14 @@
           <label>&nbsp;</label>
           <label style="display:flex;gap:8px;align-items:center;color:inherit;font-size:14px"><input type="checkbox" id="inkSaver" style="width:auto"> Ink saver (white fronts)</label>
           <label style="display:flex;gap:8px;align-items:center;color:inherit;font-size:14px"><input type="checkbox" id="cutLines" style="width:auto" checked> Dashed cut lines</label>
+          <label style="display:flex;gap:8px;align-items:center;color:inherit;font-size:14px"><input type="checkbox" id="mixYears" style="width:auto"> Mix years across sheets</label>
         </div>
       </div>
       <div id="urlWarn" class="warn hidden" style="margin-top:12px"></div>
       <h2 style="margin-top:18px">Preview</h2>
       <div class="preview-strip" id="preview"></div>
       <div class="warn" style="margin-top:14px;background:#eef4ff;border-color:#b9cdf5;color:#1d3270">
-        <b>Easiest:</b> <a href="print/uzmini-nu-cards-A4.pdf" download>download the ready-made PDF</a> (A4, all cards of the standard deck) and print it from Preview / Acrobat at <b>100% / Actual size</b>, double-sided, flip on long edge.
+        <b>Easiest:</b> <a href="print/uzmini-nu-cards-A4.pdf" download>download the ready-made PDF</a> (A4, all cards of the standard deck) and print it from Preview / Acrobat at <b>100% / Actual size</b>, double-sided, flip on long edge. Black-and-white printer? Use the <a href="print/uzmini-nu-cards-paper-A4.pdf" download>coloured-paper PDF</a> instead: black dot pattern only, meant for coloured card stock (any colours, the years are mixed across sheets so the paper colour gives nothing away).
         Use the button below only if you changed the song list.
       </div>
       <div class="row" style="margin-top:14px">

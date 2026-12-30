@@ -1,6 +1,7 @@
 import { search, encodeCard, getTrack } from './deezer.js';
 import { yearColor, textOn } from './colors.js';
 import { SILENCE } from './silence.js';
+import { paperFrontSvg, paperBackSvg, PREVIEW_TINT } from './paperstyle.js';
 
 const $ = (id) => document.getElementById(id);
 const STORE_KEY = 'musicCards.v1';
@@ -19,6 +20,8 @@ let state = {
     flip: 'long',
     backColor: '#1b1c3a',
     inkSaver: false,
+    style: 'color',        // 'color' = colour printer, 'paper' = black-only design for coloured paper
+    mixYears: false,       // shuffle print order so no sheet (= paper colour) hints at the era
     cutLines: true,
   },
 };
@@ -241,13 +244,18 @@ function renderWarnings() {
   uw.textContent = msg;
 }
 
-function qrSvg(text) {
+function qrData(text) {
   const qr = window.qrcode(0, 'M');
   qr.addData(text);
   qr.make();
   const n = qr.getModuleCount();
   let d = '';
   for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (qr.isDark(r, c)) d += `M${c} ${r}h1v1h-1z`;
+  return { n, d };
+}
+
+function qrSvg(text) {
+  const { n, d } = qrData(text);
   // 4-module white quiet zone (QR spec) is part of the SVG, whatever the code size.
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 ${n + 8} ${n + 8}" shape-rendering="crispEdges"><rect x="-4" y="-4" width="${n + 8}" height="${n + 8}" fill="#fff"/><path d="${d}" fill="#000"/></svg>`;
 }
@@ -260,10 +268,18 @@ function cardUrl(s) {
   return `${playerBase()}#c=${encodeCard(s.id, s.year)}`;
 }
 
+const isPaper = () => state.settings.style === 'paper';
+
 function frontEl(s) {
   const el = document.createElement('div');
-  el.className = 'pcard front' + (state.settings.inkSaver ? ' ink-saver' : '');
-  el.style.setProperty('--card-bg', yearColor(s.year));
+  if (isPaper()) {
+    el.className = 'pcard front paper';
+    el.style.setProperty('--paper-tint', PREVIEW_TINT);
+    el.innerHTML = paperFrontSvg();
+  } else {
+    el.className = 'pcard front' + (state.settings.inkSaver ? ' ink-saver' : '');
+    el.style.setProperty('--card-bg', yearColor(s.year));
+  }
   const a = document.createElement('div');
   a.className = 'artist' + (s.artist.length > 28 ? ' long' : '');
   a.textContent = s.artist;
@@ -279,6 +295,12 @@ function frontEl(s) {
 
 function backEl(s) {
   const el = document.createElement('div');
+  if (isPaper()) {
+    el.className = 'pcard back paper';
+    el.style.setProperty('--paper-tint', PREVIEW_TINT);
+    el.innerHTML = paperBackSvg(qrData(cardUrl(s)), state.settings.deckName);
+    return el;
+  }
   el.className = 'pcard back';
   el.style.setProperty('--back-bg', state.settings.backColor);
   el.style.setProperty('--back-fg', textOn(state.settings.backColor));
@@ -311,7 +333,7 @@ function buildPrint() {
   $('page-size').textContent = `@page { size: ${size}; margin: ${my}mm ${mx}mm; background: #fff; } :root { --card-gap: ${GAP}mm; }`;
   const root = $('print-root');
   root.innerHTML = '';
-  const songs = printable();
+  const songs = state.settings.mixYears ? mixed(printable()) : printable();
   for (let i = 0; i < songs.length; i += 9) {
     const page = songs.slice(i, i + 9);
     const cells = Array.from({ length: 9 }, (_, k) => page[k] || null);
@@ -333,6 +355,12 @@ function buildPrint() {
   return songs.length;
 }
 
+/** Same deck -> same shuffled order every time (stable PDF), but years spread over all sheets. */
+function mixed(songs) {
+  const key = (x) => { let h = 2166136261; for (const ch of `${x.id}|${x.year}`) h = Math.imul(h ^ ch.charCodeAt(0), 16777619); return h >>> 0; };
+  return songs.map((x) => [key(x), x]).sort((p, q) => p[0] - q[0]).map((p) => p[1]);
+}
+
 function renderSettings() {
   const s = state.settings;
   $('deckName').value = s.deckName;
@@ -342,6 +370,8 @@ function renderSettings() {
   $('flip').value = s.flip;
   $('backColor').value = s.backColor;
   $('inkSaver').checked = s.inkSaver;
+  $('style').value = s.style;
+  $('mixYears').checked = s.mixYears;
   $('cutLines').checked = s.cutLines;
 }
 
@@ -355,14 +385,21 @@ function renderAll() {
 for (const [id, key, prop] of [
   ['deckName', 'deckName', 'value'], ['playerUrl', 'playerUrl', 'value'], ['paper', 'paper', 'value'],
   ['flip', 'flip', 'value'], ['backColor', 'backColor', 'value'], ['inkSaver', 'inkSaver', 'checked'],
+  ['style', 'style', 'value'], ['mixYears', 'mixYears', 'checked'],
   ['cutLines', 'cutLines', 'checked'],
 ]) {
   $(id).addEventListener('input', () => {
     state.settings[key] = $(id)[prop];
     if (key === 'deckName') state.settings.deckNameEdited = true;
     save();
+    if (key === 'style' && $(id).value === 'paper' && !state.settings.mixYears) {
+      state.settings.mixYears = true; // so a sheet's paper colour never hints at the era
+      $('mixYears').checked = true;
+      save();
+    }
     renderWarnings();
     renderPreview();
+    if (key === 'mixYears' || key === 'style') buildPrint();
   });
 }
 
@@ -495,5 +532,7 @@ $('testQr').onclick = () => {
   const qs = new URLSearchParams(location.search);
   if (qs.has('paper')) state.settings.paper = qs.get('paper');
   if (qs.has('flip')) state.settings.flip = qs.get('flip');
+  if (qs.has('style')) state.settings.style = qs.get('style');
+  if (qs.has('mix')) state.settings.mixYears = qs.get('mix') === '1';
   if (qs.has('printtest')) { buildPrint(); document.body.dataset.ready = '1'; }
 })();
