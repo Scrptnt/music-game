@@ -28,7 +28,9 @@ let state = {
 
 // ---------- persistence ----------
 let storageFailed = false;
+let testMode = false; // ?printtest: query overrides apply to this page only and are never saved
 function save() {
+  if (testMode) return;
   try {
     localStorage.setItem(STORE_KEY, JSON.stringify(state));
     if (storageFailed) { storageFailed = false; renderWarnings(); }
@@ -44,6 +46,7 @@ function loadSaved() {
     state.songs = Array.isArray(s.songs) ? s.songs : [];
     state.songsEdited = !!s.songsEdited;
     state.settings = { ...state.settings, ...(s.settings || {}) };
+    delete state.settings.groupDecades; // removed option (decade grouping hinted at the era)
     return true;
   } catch { return false; }
 }
@@ -322,7 +325,12 @@ function renderPreview() {
   state.songs.slice(0, 3).forEach((s) => strip.append(frontEl(s), backEl(s)));
 }
 
+let lastPrintKey = '';
 function buildPrint() {
+  // Unchanged since the last build (e.g. Print button, then beforeprint): keep the decoded images.
+  const key = JSON.stringify([state.settings, state.songs, defaultPlayerUrl]);
+  if (key === lastPrintKey && $('print-root').childElementCount) return printable().length;
+  lastPrintKey = key;
   const { paper, flip, cutLines } = state.settings;
   const [w, h, size] = PAPER[paper] || PAPER.a4;
   // Centre the 3x3 block with page margins (0.5 mm slack so rounding can't overflow).
@@ -355,10 +363,14 @@ function buildPrint() {
   return songs.length;
 }
 
-/** Same deck -> same shuffled order every time (stable PDF), but years spread over all sheets. */
+/** Spread the years evenly: sorted by year, card i goes to sheet i % sheets, so every sheet
+ *  gets one card from each ninth of the timeline (no sheet is "the old one"). Stable output. */
 function mixed(songs) {
-  const key = (x) => { let h = 2166136261; for (const ch of `${x.id}|${x.year}`) h = Math.imul(h ^ ch.charCodeAt(0), 16777619); return h >>> 0; };
-  return songs.map((x) => [key(x), x]).sort((p, q) => p[0] - q[0]).map((p) => p[1]);
+  const sorted = [...songs].sort((a, b) => a.year - b.year);
+  const sheets = Math.ceil(sorted.length / 9);
+  const out = [];
+  for (let k = 0; k < sheets; k++) for (let i = k; i < sorted.length; i += sheets) out.push(sorted[i]);
+  return out;
 }
 
 function renderSettings() {
@@ -497,12 +509,14 @@ async function doSearch() {
 $('searchBtn').onclick = doSearch;
 $('q').addEventListener('keydown', (e) => { if (e.key === 'Enter') doSearch(); });
 
-$('printBtn').onclick = () => {
+$('printBtn').onclick = async () => {
   document.activeElement?.blur?.();
   const n = buildPrint();
   if (!n) { alert('No printable songs (each needs a Deezer ID and a year).'); return; }
   const skipped = state.songs.length - n;
   if (skipped && !confirm(`${skipped} song(s) are missing a Deezer ID or year and will be left out. Print the other ${n}?`)) return;
+  // Paper style uses images: make sure they are decoded so the print never misses the artwork.
+  await Promise.all([...$('print-root').querySelectorAll('img')].map((i) => i.decode().catch(() => {})));
   window.print();
 };
 // Also cover the browser's own Print command (Cmd/Ctrl+P).
@@ -528,12 +542,17 @@ $('testQr').onclick = () => {
   if (state.settings.playerUrl === defaultPlayerUrl) state.settings.playerUrl = '';
   renderSettings();
   renderAll();
-  // ?paper=letter&flip=short lets automated print tests pick settings; ?printtest builds the sheets.
+  // ?printtest&paper=letter&flip=short... lets automated print builds pick settings (not saved).
   const qs = new URLSearchParams(location.search);
+  if (!qs.has('printtest')) return;
+  testMode = true;
   if (qs.has('paper')) state.settings.paper = qs.get('paper');
   if (qs.has('flip')) state.settings.flip = qs.get('flip');
   if (qs.has('style')) state.settings.style = qs.get('style');
   if (qs.has('mix')) state.settings.mixYears = qs.get('mix') === '1';
   if (qs.has('player')) state.settings.playerUrl = qs.get('player');
-  if (qs.has('printtest')) { buildPrint(); document.body.dataset.ready = '1'; }
+  renderSettings();
+  renderAll();
+  buildPrint();
+  document.body.dataset.ready = '1';
 })();

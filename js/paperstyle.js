@@ -96,12 +96,30 @@ function grooveImage() {
   return (grooveUrl = c.toDataURL('image/png'));
 }
 
+const NAME_FONT = "ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+const fitCache = new Map();
+/** Font size (mm) and letter spacing so the deck name fits maxW mm; 4.1 mm when it already fits. */
+function fitName(name, maxW) {
+  if (fitCache.has(name)) return fitCache.get(name);
+  const g = document.createElement('canvas').getContext('2d');
+  g.font = `800 100px ${NAME_FONT}`;
+  const n = [...name].length;
+  const width = (size, spacing) => (g.measureText(name).width / 100) * size + spacing * Math.max(0, n - 1);
+  let size = 4.1, spacing = 0.9;
+  if (width(size, spacing) > maxW) { spacing = 0.3; size = Math.max(2.2, (maxW - spacing * Math.max(0, n - 1)) / (g.measureText(name).width / 100)); size = Math.min(size, 4.1); }
+  const out = { size: f(size), spacing, squeeze: width(size, spacing) > maxW };
+  fitCache.set(name, out);
+  return out;
+}
+
 /** Complete card back: record grooves, QR on clear paper, deck name in a black pill.
  *  The name is drawn in the "halo" colour: white = unprinted paper. */
 export function paperBackSvg(qr, deckName) {
   const q = QR_BOX, hole = HOLE, pill = PILL;
   const name = String(deckName || '').replace(/[<>&"]/g, (c) => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', '"': '&quot;' }[c]));
   const n = qr.n + 8;
+  // Long deck names: shrink to fit the pill (white text outside it would be invisible on paper).
+  const { size, spacing, squeeze } = fitName(String(deckName || ''), pill.w - pill.h); // keep clear of the round ends
   return `<img class="cardart" src="${grooveImage()}" alt="">
   <svg class="cardart" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" aria-hidden="true">
     ${frame()}
@@ -109,8 +127,8 @@ export function paperBackSvg(qr, deckName) {
     <svg x="${q.x}" y="${q.y}" width="${q.s}" height="${q.s}" viewBox="-4 -4 ${n} ${n}" shape-rendering="crispEdges"><path d="${qr.d}" fill="#000"/></svg>
     <rect x="${pill.x}" y="${pill.y}" width="${pill.w}" height="${pill.h}" rx="${pill.h / 2}" fill="#000"/>
     <text x="${CX}" y="${pill.y + pill.h / 2}" text-anchor="middle" dominant-baseline="central"
-      font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
-      font-weight="800" font-size="4.1" letter-spacing="0.9" style="fill: var(--halo, #fff)">${name}</text>
+      font-family="${NAME_FONT}"
+      font-weight="800" font-size="${size}" letter-spacing="${spacing}" style="fill: var(--halo, #fff)"${squeeze ? ` textLength="${pill.w - pill.h}" lengthAdjust="spacingAndGlyphs"` : ''}>${name}</text>
   </svg>`;
 }
 

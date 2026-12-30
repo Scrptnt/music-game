@@ -273,9 +273,10 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 /* Coloured-paper style: black line art (SVG) + black text, no backgrounds. */
 .pcard .cardart { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
-.pcard.paper { background: transparent; color: #111; }
+.pcard.paper { background: transparent; color: #000; } /* pure black: grey would be halftoned by a mono laser */
 .pcard.front.paper > div { position: relative; z-index: 1; }
-.pcard.front.paper .year { color: #111; }
+.pcard.front.paper .year { color: #000; }
+.pcard.front.paper .artist, .pcard.front.paper .title { padding: 0 0.5mm; } /* room for the halo inside overflow:hidden */
 .pcard.paper { --halo: #fff; }
 .maker .preview-strip .pcard.paper { --halo: var(--paper-tint, #f4e9b5); }
 /* Unprinted halo around artist/title so the dot pattern never touches the letters. */
@@ -315,4 +316,5 @@ html:has(body.maker) { color-scheme: light; background: #fff; }
   .sheet:last-child { break-after: auto; page-break-after: auto; }
   .sheet .pcard { border-radius: 0; }
   .sheet.cutlines .pcard { outline: 0.15mm dashed #bbb; outline-offset: -0.075mm; }
+  .sheet.cutlines .pcard.paper { outline-color: #000; outline-width: 0.1mm; } /* grey would be specks on a mono laser */
 }
